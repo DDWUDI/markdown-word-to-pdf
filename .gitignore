@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.pdb
+*.log
+*.tmp
+*.bak
+*.user
+Thumbs.db
+.DS_Store
