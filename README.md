@@ -36,7 +36,9 @@
 ### 下载使用
 
 - **夸克网盘下载**：https://pan.quark.cn/s/824742f070bc
-- **GitHub Releases**：前往本仓库的 **Releases** 页面下载最新的单文件 `.exe`（例如 `Markdown转PDF工具_v40.exe`），双击即可运行。
+- **GitHub Releases**：前往本仓库的 **Releases** 页面下载最新的单文件 `.exe`，双击即可运行：
+  - 中文版：`Markdown转PDF工具_v40.exe`
+  - 英文版：`MarkdownWordToPDF_v40_EN.exe`
 
 ### 运行环境
 
@@ -99,7 +101,9 @@ No Python, Node.js, or Microsoft Office installation required—just copy the si
 ### Download
 
 - **Quark Cloud Drive**: https://pan.quark.cn/s/824742f070bc
-- **GitHub Releases**: Download the latest single-file `.exe` (e.g. `Markdown转PDF工具_v40.exe`) from the **Releases** page and run it directly.
+- **GitHub Releases**: Download the latest single-file `.exe` from the **Releases** page and run it directly:
+  - Chinese Edition: `Markdown转PDF工具_v40.exe`
+  - English Edition: `MarkdownWordToPDF_v40_EN.exe`
 
 ### Requirements
 
